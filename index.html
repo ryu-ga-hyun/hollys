@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOLLYS</title>
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/hollys.css">
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/skrollr/0.6.30/skrollr.min.js"></script>
+    <script src="js/hollys.js" defer></script>
+</head>
+ 
+<body>
+    <header>
+        <div class="header-inner">
+            <div class="header-item">
+                <div class="logo">
+                    <a href="https://www.hollys.co.kr"><svg id="Layer_2" data-name="Layer 2"
+                            xmlns="http://www.w3.org/2000/svg" viewBox="0 0 331.64 273.89">
+                            <g id="Layer_1-2" data-name="Layer 1">
+                                <g>
+                                    <path class="cls-1"
+                                        d="m131.93,162.4c0-5.85.13-11.8-.02-17.75-.54-21.2-1.13-42.41-1.82-63.61-.08-2.47.65-3.79,2.85-4.93,10.18-5.28,20.22-10.81,30.41-16.05,1.26-.65,3.42-.65,4.67,0,10.31,5.3,20.53,10.75,30.67,16.36,1.2.67,2.51,2.55,2.48,3.84-.64,27.07-1.47,54.13-2.28,81.19-.01.35-.19.69-.27.96h-66.71Z" />
+                                    <path class="cls-1"
+                                        d="m82.85,54.9c12.03,7.64,23.2,14.68,34.26,21.88.89.58,1.5,2.22,1.55,3.39.6,16.21,1.09,32.43,1.58,48.64.31,10.1.57,20.21.85,30.31.04,1.34,0,2.69,0,4.17-10.42,1.11-20.53,2.19-31.12,3.31-2.36-37.05-4.72-73.93-7.13-111.7Z" />
+                                    <path class="cls-1"
+                                        d="m210.19,163.28c.4-13.93.77-27.52,1.18-41.11.41-13.6.94-27.19,1.24-40.78.06-2.64.77-4.26,3.1-5.7,9.88-6.07,19.61-12.37,29.41-18.58.91-.58,1.89-1.07,3.43-1.93-2.38,37.36-4.72,74.14-7.1,111.4-10.38-1.09-20.56-2.17-31.26-3.3Z" />
+                                    <path class="cls-1"
+                                        d="m134.01,237.71c.02,19.8-15.8,35.76-35.56,35.88-19.8.12-35.9-16.04-35.85-35.98.05-19.78,15.99-35.67,35.76-35.65,19.76.02,35.62,15.93,35.64,35.75Zm-35.66-20.32c-11.31-.02-20.57,9.2-20.51,20.44.06,11.1,9.19,20.26,20.26,20.33,11.3.08,20.59-9.03,20.69-20.28.09-11.24-9.12-20.48-20.44-20.5Z" />
+                                    <path class="cls-1"
+                                        d="m35.37,272.21v-28.65h-18.5v28.55H0v-69.23h16.59v26.53h18.7v-26.4h16.77v69.21h-16.69Z" />
+                                    <path class="cls-1"
+                                        d="m330.67,207.5c-2.04,4.25-3.9,8.15-5.65,11.81-3.8-1.5-7.19-3.05-10.73-4.14-1.96-.6-4.35-1.03-6.21-.45-2.01.63-4.65,2.22-5.14,3.94-.5,1.72.88,4.45,2.21,6.11,1.24,1.54,3.47,2.33,5.33,3.33,3.4,1.83,6.93,3.43,10.25,5.38,8.31,4.87,11.77,12.35,10.73,21.76-1.05,9.51-7.25,14.73-15.87,17.34-10.66,3.23-20.29.09-29.85-5.07,2.08-4.23,3.99-8.11,5.62-11.43,5.75,1.25,11.11,2.63,16.56,3.52,3.45.57,6.48-.67,7.88-4.25,1.26-3.22.03-6.84-3.37-9.09-2.37-1.56-5.09-2.59-7.62-3.91-3.08-1.61-6.29-3.06-9.17-4.98-7.09-4.73-10.37-11.41-8.77-19.93,1.6-8.46,7.35-12.9,15.4-14.91,10.03-2.5,19.2-.34,28.41,4.97Z" />
+                                    <path class="cls-1"
+                                        d="m262.73,272.48h-16.96c0-6.41-.23-12.62.07-18.81.28-5.9-.98-11.15-3.72-16.43-5.8-11.14-11.06-22.56-16.87-34.52,5.6,0,10.74-.11,15.87.12.8.04,1.76,1.5,2.26,2.5,3.56,7.13,7.02,14.3,10.77,22,.73-1.22,1.31-2.05,1.75-2.95,3.12-6.38,6.09-12.83,9.39-19.11.63-1.2,2.45-2.38,3.8-2.47,4.46-.31,8.96-.12,14.12-.12-.64,1.42-1.08,2.48-1.58,3.52-5.81,11.99-11.7,23.95-17.4,35.99-.92,1.94-1.4,4.25-1.45,6.4-.17,7.83-.07,15.67-.07,23.89Z" />
+                                    <path class="cls-1"
+                                        d="m191.95,202.85h16.68v54.36h24.83c-2.54,5.14-4.74,9.7-7.07,14.18-.32.61-1.35,1.21-2.06,1.21-10.71.08-21.42.05-32.36.05v-69.82Z" />
+                                    <path class="cls-1"
+                                        d="m158.94,202.88v54.48h24.64c-2.46,4.96-4.58,9.43-6.93,13.78-.41.76-1.72,1.46-2.62,1.47-10.47.1-20.94.06-31.71.06v-69.8h16.62Z" />
+                                    <path class="cls-1"
+                                        d="m150.74,46.12c.86-5.17,1.78-9.44,2.19-13.76.15-1.57-.48-3.61-1.49-4.83-2.82-3.44-6.02-6.57-9.21-9.98,4.33-.67,8.77-1.16,13.11-2.14,1.52-.35,3.26-1.62,4.06-2.96,2.26-3.84,4.08-7.95,6.31-12.44,2.24,4.5,4.06,8.6,6.32,12.45.79,1.35,2.54,2.61,4.06,2.95,4.33.98,8.77,1.47,13.48,2.2-3.44,3.51-6.72,6.56-9.61,9.94-1.02,1.19-1.63,3.25-1.48,4.83.41,4.32,1.32,8.59,2.18,13.71-4.48-2.32-8.44-4.2-12.22-6.38-1.97-1.14-3.51-1.14-5.48,0-3.75,2.18-7.67,4.06-12.22,6.42Z" />
+                                    <path class="cls-1" id="star"
+                                        d="m150.74,46.12c.86-5.17,1.78-9.44,2.19-13.76.15-1.57-.48-3.61-1.49-4.83-2.82-3.44-6.02-6.57-9.21-9.98,4.33-.67,8.77-1.16,13.11-2.14,1.52-.35,3.26-1.62,4.06-2.96,2.26-3.84,4.08-7.95,6.31-12.44,2.24,4.5,4.06,8.6,6.32,12.45.79,1.35,2.54,2.61,4.06,2.95,4.33.98,8.77,1.47,13.48,2.2-3.44,3.51-6.72,6.56-9.61,9.94-1.02,1.19-1.63,3.25-1.48,4.83.41,4.32,1.32,8.59,2.18,13.71-4.48-2.32-8.44-4.2-12.22-6.38-1.97-1.14-3.51-1.14-5.48,0-3.75,2.18-7.67,4.06-12.22,6.42Z" />
+                                    <path class="cls-1"
+                                        d="m253.22,33.96c.08,5.32-3.97,9.6-9.22,9.75-5.5.16-9.79-3.96-9.85-9.45-.07-5.47,4.17-9.82,9.56-9.81,5.2.01,9.44,4.25,9.51,9.51Z" />
+                                    <path class="cls-1"
+                                        d="m97.26,34.19c-.04,5.36-4.1,9.47-9.41,9.52-5.44.05-9.71-4.23-9.66-9.68.04-5.25,4.25-9.52,9.45-9.58,5.37-.07,9.66,4.27,9.62,9.74Z" />
+                                </g>
+                            </g>
+                        </svg></a>
+                </div>
+                <div class="header-menu">
+                    <ul>
+                        <li><a href="#">MENU</a>
+                            <ul>
+                                <li>COFFEE</li>
+                                <li>NON-COFFEE</li>
+                                <li>BLENDED</li>
+                                <li>ADE・TEA・JUICE</li>
+                                <li>DESSERT</li>
+                                <li>FOOD</li>
+                                <li>SEASON</li>
+                                <li>MD</li>
+                            </ul>
+                        </li>
+                        <li><a href="#">STORE</a>
+                            <ul>
+                                <li>SEARCH</li>
+                                <li>NOW OPEN</li>
+                                <li>DRIVE THRU</li>
+                                <li>OPEN 24H</li>
+                            </ul>
+                        </li>
+                        <li><a href="#" style="line-height: 62px;">MEMBERSHIP <span>& EVENT</span></a>
+                            <ul>
+                                <li>멤버십 안내</li>
+                                <li>등급 및 혜택</li>
+                                <li>쿠폰・프로모션</li>
+                                <li>이벤트 참여하기</li>
+                                <li>당첨자 발표</li>
+                            </ul>
+                        </li>
+                        <li><a href="#">ONLINE</a>
+                            <ul>
+                                <li>할리스콘</li>
+                                <li>할리스카드</li>
+                                <li>스마트 오더</li>
+                                <li>E-STORE</li>
+                                <li>구매내역</li>
+                            </ul>
+                        </li>
+                        <li><a href="#">HOLLYS</a>
+                            <ul>
+                                <li>ABOUT</li>
+                                <li>OUR STORY</li>
+                                <li>가맹안내</li>
+                                <li>B2B/케이터링</li>
+                                <li>위치 및 문의</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+                <div class="header-btn">
+                    <a class="btn-search"><img src="images/search.png" alt="search"></a>
+                    <a class="btn-user"><img src="images/user.png" alt="user"></a>
+                    <a class="btn-lang"><img src="images/lang.png" alt="language"></a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="main-visual">
+            <div class="main-inner">
+                <div class="main-frame">
+                    <img src="images/frame.png" alt="frame">
+                </div>
+                <div class="main-banner">
+                    <div class="main-slide">
+                        <div class="swiper main">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide"><img src="images/mainbanner-1.png" alt="main-banner"></div>
+                                <div class="swiper-slide"><img src="images/mainbanner-2.png" alt="main-banner"></div>
+                                <div class="swiper-slide"><img src="images/mainbanner-3.png" alt="main-banner"></div>
+                                <div class="swiper-slide"><img src="images/mainbanner-4.png" alt="main-banner"></div>
+                                <div class="swiper-slide"><img src="images/mainbanner-5.png" alt="main-banner"></div>
+                                <div class="swiper-slide"><img src="images/mainbanner-6.png" alt="main-banner"></div>
+                            </div>
+                            <div class="swiper-pagination"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="benefits">
+            <div class="benefits-inner">
+                <div data-aos="fade-up">
+                    <p>할리스를 더 쉽고 빠르게 즐기는 방법</p>
+                </div>
+                <div class="benefits-item">
+                    <div class="benefits-sec">
+                        <div class="item-inner" data-aos="fade-right" data-aos-delay="300">
+                            <div class="item-hover">
+                                <div class="logo"><img src="images/logo-white-bright.png" alt="logo"></div>
+                                <button style="width: 11.5rem;">쇼핑하러 가기</button>
+                            </div>
+                        </div>
+                        <p>E-STORE</p>
+                    </div>
+                    <div class="benefits-sec">
+                        <div class="item-inner" data-aos="fade-up" data-aos-delay="300">
+                            <div class="item-hover">
+                                <div class="logo"><img src="images/logo-white-bright.png" alt="logo"></div>
+                                <button>앱으로 간편하게 주문하기</button>
+                            </div>
+                        </div>
+                        <p>스마트 오더</p>
+                    </div>
+                    <div class="benefits-sec">
+                        <div class="item-inner" data-aos="fade-left" data-aos-delay="300">
+                            <div class="item-hover">
+                                <div class="logo"><img src="images/logo-white-bright.png" alt="logo"></div>
+                                <button style="width: 260px;">회원가입하고 혜택받기</button>
+                            </div>
+                            <div class="join">
+                                <svg width="104" height="99" viewBox="0 0 104 99" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M71.612 96.4665H32.3645C32.2932 95.1006 32.1805 93.5776 32.1355 92.0545C31.6924 77.1568 31.2681 62.2628 30.8137 47.3651C30.7912 46.568 30.9827 46.089 31.7224 45.6961C38.2148 42.2607 44.681 38.7767 51.1809 35.3601C51.6127 35.1318 52.3787 35.1356 52.8143 35.3638C59.318 38.7805 65.7954 42.2345 72.2503 45.741C72.6971 45.9842 73.159 46.7214 73.144 47.2154C72.7009 63.3742 72.1977 79.5293 71.7021 95.6844C71.6946 95.9539 71.642 96.2233 71.6157 96.4628L71.612 96.4665Z" />
+                                    <path
+                                        d="M25.6468 97.0129C19.3571 97.6827 13.2628 98.3339 7.0482 98.9963C5.64383 76.9659 4.23945 54.9281 2.82381 32.7331C3.29694 32.9875 3.66494 33.1597 4.00664 33.3767C10.3714 37.4146 16.7211 41.4674 23.1009 45.4827C23.8106 45.9281 24.1072 46.3958 24.1335 47.2565C24.6142 63.5127 25.1361 79.7651 25.643 96.0212C25.6543 96.3393 25.643 96.6574 25.643 97.0091L25.6468 97.0129Z" />
+                                    <path
+                                        d="M96.9508 98.9963C90.6949 98.3301 84.6005 97.679 78.5737 97.0353C78.5737 94.0266 78.4986 91.0067 78.5888 87.9904C78.9004 77.2017 79.2684 66.4129 79.6139 55.6204C79.7078 52.7239 79.7791 49.8274 79.918 46.9347C79.9368 46.5418 80.1771 46.0029 80.4888 45.8008C87.2704 41.4674 94.0782 37.1676 100.882 32.8678C100.916 32.8491 100.972 32.8678 101.164 32.8678C99.7595 54.8944 98.3589 76.9098 96.9508 99V98.9963Z" />
+                                    <path class="star"
+                                        d="M51.9957 0C53.3813 2.79543 54.6693 5.31393 55.8784 7.86985C56.2727 8.70436 56.7308 9.1422 57.7221 9.26195C60.5459 9.59501 63.3547 10.0778 66.0996 10.4894C64.1733 12.5139 62.3296 14.5497 60.3694 16.4657C59.5508 17.2665 59.2429 17.9626 59.4907 19.1376C60.0653 21.8208 60.437 24.5451 60.9402 27.5426C59.3406 26.7156 57.7822 26.1655 56.5318 25.2112C53.4489 22.8611 50.5613 22.8462 47.4747 25.2075C46.2355 26.1543 44.6922 26.7044 43.0626 27.5501C43.5807 24.4628 44.0126 21.585 44.5721 18.7335C44.7448 17.8653 44.497 17.3638 43.9225 16.7838C41.8947 14.7331 39.9196 12.6262 37.8844 10.4969C40.6894 10.074 43.5394 9.59875 46.4083 9.2395C47.2832 9.13098 47.7075 8.74554 48.0605 8.00832C49.2996 5.41498 50.5951 2.84782 51.9957 0.00374586V0Z" />
+                                    <path
+                                        d="M51.9957 0C53.3813 2.79543 54.6693 5.31393 55.8784 7.86985C56.2727 8.70436 56.7308 9.1422 57.7221 9.26195C60.5459 9.59501 63.3547 10.0778 66.0996 10.4894C64.1733 12.5139 62.3296 14.5497 60.3694 16.4657C59.5508 17.2665 59.2429 17.9626 59.4907 19.1376C60.0653 21.8208 60.437 24.5451 60.9402 27.5426C59.3406 26.7156 57.7822 26.1655 56.5318 25.2112C53.4489 22.8611 50.5613 22.8462 47.4747 25.2075C46.2355 26.1543 44.6922 26.7044 43.0626 27.5501C43.5807 24.4628 44.0126 21.585 44.5721 18.7335C44.7448 17.8653 44.497 17.3638 43.9225 16.7838C41.8947 14.7331 39.9196 12.6262 37.8844 10.4969C40.6894 10.074 43.5394 9.59875 46.4083 9.2395C47.2832 9.13098 47.7075 8.74554 48.0605 8.00832C49.2996 5.41498 50.5951 2.84782 51.9957 0.00374586V0Z" />
+                                    <path
+                                        d="M98.205 14.6208C101.363 14.5946 103.939 17.0906 103.999 20.2416C104.059 23.415 101.461 26.0906 98.2876 26.1206C95.1747 26.1505 92.5687 23.5871 92.5312 20.4586C92.4898 17.1879 94.9644 14.647 98.2087 14.6208H98.205Z" />
+                                    <path
+                                        d="M11.4716 20.3726C11.4603 23.5272 8.93322 26.0944 5.80529 26.1206C2.64732 26.1468 -0.0112294 23.4973 3.56693e-05 20.3314C0.0113007 17.1281 2.6323 14.5684 5.8466 14.6208C9.03836 14.6732 11.4829 17.173 11.4716 20.3688V20.3726Z" />
+                                </svg>
+                                <img src="images/logo-vip.png" alt="logo-vip" class="logo-vip">
+                            </div>
+                        </div>
+                        <p>멤버십 가입</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="line1">
+            <div class="line1-1"></div>
+            <div class="line1-2"></div>
+        </div>
+        <div class="event-banner">
+            <div class="event-frame">
+                <div class="event-text">
+                    <h1>HOLLYS EVENT</h1>
+                    <P>할리스의 새로운 소식을 확인해보세요!</P>
+                </div>
+                <div class="event-slide">
+                    <div class="swiper event">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <img src="images/event-1.png" alt="event">
+                                <div class="logo"><img src="images/logo-red.png" alt="logo-red"></div>
+                                <div class="slide-text">
+                                    <p>2025.06.01 ~ 2025.06.30</p>
+                                    <span></span>
+                                    <p>[멤버십 혜택]</p>
+                                    <p>할리스 멤버십 회원만을 위한 6월의 혜택 안내</p>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="images/event-2.png" alt="event">
+                                <div class="logo"><img src="images/logo-red.png" alt="logo-red"></div>
+                                <div class="slide-text">
+                                    <p>2025.06.12 ~ 소진 시 까지</p>
+                                    <span></span>
+                                    <p>[콜라보 이벤트]</p>
+                                    <p>미피와 함께하는 할리스의 여름 바캉스!</p>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="images/event-3.png" alt="event">
+                                <div class="logo"><img src="images/logo-red.png" alt="logo-red"></div>
+                                <div class="slide-text">
+                                    <p>2025.06.12 ~ 2025.06.25</p>
+                                    <span></span>
+                                    <p>[추첨 이벤트]</p>
+                                    <p>미피와 함께하는 여름 바캉스 자랑하기</p>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="images/event-4.png" alt="event">
+                                <div class="logo"><img src="images/logo-red.png" alt="logo-red"></div>
+                                <div class="slide-text">
+                                    <p>2025.05.20 ~ 2025.05.26</p>
+                                    <span></span>
+                                    <p>[추첨 이벤트]</p>
+                                    <p>이번 주말, 공원 옆 할리스로 피크닉 가자!</p>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="images/event-5.png" alt="event">
+                                <div class="logo"><img src="images/logo-red.png" alt="logo-red"></div>
+                                <div class="slide-text">
+                                    <p>2025.05.07 ~ 2025.05.13</p>
+                                    <span></span>
+                                    <p>[추첨 이벤트]</p>
+                                    <p>오사카 난바마루이점 오픈 1주년 이벤트</p>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="images/event-6.png" alt="event">
+                                <div class="logo"><img src="images/logo-red.png" alt="logo-red"></div>
+                                <div class="slide-text">
+                                    <p>2025.07.04 ~ 2025.09.23</p>
+                                    <span></span>
+                                    <p>[매장 이벤트]</p>
+                                    <p>할리스, 여름 느낌 물씬! <br>퓨어 세라믹 텀블러 3종 출시</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-pagination"></div>
+                    </div>
+                    <div class="btn-next"></div>
+                    <div class="btn-prev"></div>
+                </div>
+            </div>
+        </div>
+        <div class="line2">
+            <div class="line-inner">
+                <div class="line-wrapper">
+                    <img src="images/logo-white.png" alt="logo-white" class="logo-white">
+                    <img src="images/logo-typo.png" alt="logo-typo" class="logo-typo">
+                    <img src="images/logo-white.png" alt="logo-white" class="logo-white">
+                    <img src="images/logo-typo.png" alt="logo-typo" class="logo-typo">
+                    <img src="images/logo-white.png" alt="logo-white" class="logo-white">
+                    <img src="images/logo-typo.png" alt="logo-typo" class="logo-typo">
+                    <img src="images/logo-white.png" alt="logo-white" class="logo-white">
+                    <img src="images/logo-typo.png" alt="logo-typo" class="logo-typo">
+                    <img src="images/logo-white.png" alt="logo-white" class="logo-white">
+                    <img src="images/logo-typo.png" alt="logo-typo" class="logo-typo">
+                    <img src="images/logo-white.png" alt="logo-white" class="logo-white">
+                    <img src="images/logo-typo.png" alt="logo-typo" class="logo-typo">
+                    <img src="images/logo-white.png" alt="logo-white" class="logo-white">
+                    <img src="images/logo-typo.png" alt="logo-typo" class="logo-typo">
+                    <img src="images/logo-white.png" alt="logo-white" class="logo-white">
+                    <img src="images/logo-typo.png" alt="logo-typo" class="logo-typo">
+                    <img src="images/logo-white.png" alt="logo-white" class="logo-white">
+                    <img src="images/logo-typo.png" alt="logo-typo" class="logo-typo">
+                </div>
+                <div class="line-wrapper">
+                    <img src="images/logo-white.png" alt="logo-white" class="logo-white">
+                    <img src="images/logo-typo.png" alt="logo-typo" class="logo-typo">
+                    <img src="images/logo-white.png" alt="logo-white" class="logo-white">
+                    <img src="images/logo-typo.png" alt="logo-typo" class="logo-typo">
+                    <img src="images/logo-white.png" alt="logo-white" class="logo-white">
+                    <img src="images/logo-typo.png" alt="logo-typo" class="logo-typo">
+                    <img src="images/logo-white.png" alt="logo-white" class="logo-white">
+                    <img src="images/logo-typo.png" alt="logo-typo" class="logo-typo">
+                    <img src="images/logo-white.png" alt="logo-white" class="logo-white">
+                    <img src="images/logo-typo.png" alt="logo-typo" class="logo-typo">
+                    <img src="images/logo-white.png" alt="logo-white" class="logo-white">
+                    <img src="images/logo-typo.png" alt="logo-typo" class="logo-typo">
+                    <img src="images/logo-white.png" alt="logo-white" class="logo-white">
+                    <img src="images/logo-typo.png" alt="logo-typo" class="logo-typo">
+                    <img src="images/logo-white.png" alt="logo-white" class="logo-white">
+                    <img src="images/logo-typo.png" alt="logo-typo" class="logo-typo">
+                    <img src="images/logo-white.png" alt="logo-white" class="logo-white">
+                    <img src="images/logo-typo.png" alt="logo-typo" class="logo-typo">
+                </div>
+            </div>
+        </div>
+        <div class="best-menu">
+            <div class="best-inner">
+                <div class="best-text" data-bottom-top="top: 50%;" data-center-top="top: 20%">
+                    <h1 style="font-size: 70px; letter-spacing: 3px;">WHAT'S YOUR</h1>
+                    <img src="images/logo-red.png" alt="logo-red" id="logo-red">
+                    <h1 style="color: #BA000D;">FAVORITE?</h1>
+                </div>
+                <div class="best-item">
+                    <div class="swiper best-slide" data-aos="fade-up" data-aos-delay="900" data-aos-anchor=".best-text">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide cheese">
+                                <div class="inner-img">
+                                    <img src="images/favorite-1.png" alt="best">
+                                </div>
+                                <div class="text">
+                                    <h1>딸기 치즈케익 할리치노</h1>
+                                    <p>치즈케익맛 아이스블렌디드 음료에 <br> 상큼한 딸기를 토핑한 <br> 할리스 시그니처 메뉴</p>
+                                </div>
+                            </div>
+                            <div class="swiper-slide bingsu">
+                                <div class="inner-img">
+                                    <img src="images/favorite-2.png" alt="best">
+                                </div>
+                                <div class="text">
+                                    <h1>팥 듬뿍 컵빙수</h1>
+                                    <p>부드러운 우유얼음에 국내산 팥, <br> 쫀득한 찹쌀떡이 어우러진 전통 빙수</p>
+                                </div>
+                            </div>
+                            <div class="swiper-slide water">
+                                <div class="inner-img">
+                                    <img src="images/favorite-3.png" alt="best" >
+                                </div>
+                                <div class="text">
+                                    <h1>리얼 수박 생과일 주스</h1>
+                                    <p>신선한 수박 <br> 그대로 갈아만든 생과일 주스</p>
+                                </div>
+                            </div>
+                            <div class="swiper-slide rice">
+                                <div class="inner-img">
+                                    <img src="images/favorite-4.png" alt="best">
+                                </div>
+                                <div class="text">
+                                    <h1>수플레 오믈렛 라이스</h1>
+                                    <p>부드럽고 포슬한 식감의 오믈렛과 <br> 아라비아따 소스로 구성된 <br> 오믈렛 라이스</p>
+                                </div>
+                            </div>
+                            <div class="swiper-slide peach">
+                                <div class="inner-img">
+                                    <img src="images/favorite-5.png" alt="best">
+                                </div>
+                                <div class="text">
+                                    <h1>복숭아 얼그레이</h1>
+                                    <p>달콤한 복숭아와 <br> 얼그레이의 베르가못 향의 조화, <br> 깔끔하면서도 달콤한 <br> 티베리에이션 음료</p>
+                                </div>
+                            </div>
+                            <div class="swiper-slide choco">
+                                <div class="inner-img">
+                                    <img src="images/favorite-6.png" alt="best">
+                                </div>
+                                <div class="text">
+                                    <h1>헤이즐넛 초코칩 할리치노</h1>
+                                    <p>다크 초콜릿과 헤이즐넛이 어우러져 <br> 달달함 가득한 초콜릿 할리치노</p>
+                                </div>
+                            </div>
+                            <div class="swiper-slide vanilla">
+                                <div class="inner-img">
+                                    <img src="images/favorite-7.png" alt="best">
+                                </div>
+                                <div class="text">
+                                    <h1>바닐라 딜라이트</h1>
+                                    <p>카페라떼에 바닐라빈으로 만든 <br> 바닐라 파우더를 더해 <br> 더욱 풍부하고 감미로운 <br> 할리스만의 바닐라라떼</p>
+                                </div>
+                            </div>
+                            <div class="swiper-slide cheese">
+                                <div class="inner-img">
+                                    <img src="images/favorite-1.png" alt="best">
+                                </div>
+                                <div class="text">
+                                    <h1>딸기 치즈케익 할리치노</h1>
+                                    <p>치즈케익맛 아이스블렌디드 음료에 <br> 상큼한 딸기를 토핑한 <br> 할리스 시그니처 메뉴</p>
+                                </div>
+                            </div>
+                            <div class="swiper-slide bingsu">
+                                <div class="inner-img">
+                                    <img src="images/favorite-2.png" alt="best">
+                                </div>
+                                <div class="text">
+                                    <h1>팥 듬뿍 컵빙수</h1>
+                                    <p>부드러운 우유얼음에 국내산 팥, <br> 쫀득한 찹쌀떡이 어우러진 전통 빙수</p>
+                                </div>
+                            </div>
+                            <div class="swiper-slide water">
+                                <div class="inner-img">
+                                    <img src="images/favorite-3.png" alt="best">
+                                </div>
+                                <div class="text">
+                                    <h1>리얼 수박 생과일 주스</h1>
+                                    <p>신선한 수박 <br> 그대로 갈아만든 생과일 주스</p>
+                                </div>
+                            </div>
+                            <div class="swiper-slide rice">
+                                <div class="inner-img">
+                                    <img src="images/favorite-4.png" alt="best">
+                                </div>
+                                <div class="text">
+                                    <h1>수플레 오믈렛 라이스</h1>
+                                    <p>부드럽고 포슬한 식감의 오믈렛과 <br> 아라비아따 소스로 구성된 <br> 오믈렛 라이스</p>
+                                </div>
+                            </div>
+                            <div class="swiper-slide peach">
+                                <div class="inner-img">
+                                    <img src="images/favorite-5.png" alt="best">
+                                </div>
+                                <div class="text">
+                                    <h1>복숭아 얼그레이</h1>
+                                    <p>달콤한 복숭아와 <br> 얼그레이의 베르가못 향의 조화, <br> 깔끔하면서도 달콤한 <br> 티베리에이션 음료</p>
+                                </div>
+                            </div>
+                            <div class="swiper-slide choco">
+                                <div class="inner-img">
+                                    <img src="images/favorite-6.png" alt="best">
+                                </div>
+                                <div class="text">
+                                    <h1>헤이즐넛 초코칩 할리치노</h1>
+                                    <p>다크 초콜릿과 헤이즐넛이 어우러져 <br> 달달함 가득한 초콜릿 할리치노</p>
+                                </div>
+                            </div>
+                            <div class="swiper-slide vanilla">
+                                <div class="inner-img">
+                                    <img src="images/favorite-7.png" alt="best">
+                                </div>
+                                <div class="text">
+                                    <h1>바닐라 딜라이트</h1>
+                                    <p>카페라떼에 바닐라빈으로 만든 <br> 바닐라 파우더를 더해 <br> 더욱 풍부하고 감미로운 <br> 할리스만의 바닐라라떼</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="line3">
+            <div class="line3-1"></div>
+            <div class="line3-2"></div>
+        </div>
+        <div class="youtube-video">
+            <div class="video-inner">
+                <iframe height="692" data-0="width: 0px;" data-center-top="width: 1230px;" data-aos-delay="1000"
+                    data-aos-anchor=".video-inner" data-aos-duration="1000"
+                    src="https://www.youtube.com/embed/LvD0HtqRbYw?autoplay=1&mute=1&controls=0&loop=1&playlist=LvD0HtqRbYw&playsinline=1"></iframe>
+            </div>
+        </div>
+        <div class="connection">
+            <div class="connection-inner">
+                <div class="con-item">
+                    <div class="con-text" data-aos="fade-right">
+                        <h1>OFFLINE STORE</h1>
+                        <P>가까운 할리스 매장을 쉽게 찾아보세요!</P>
+                    </div>
+                    <div class="con-img" data-aos="fade-up" data-aos-anchor=".con-img" data-aos-delay="100">
+                        <img src="images/Location.png" alt="location">
+                    </div>
+                </div>
+                <div class="con-item">
+                    <div class="con-text" data-aos="fade-left">
+                        <h1>FRANCHISE</h1>
+                        <P>할리스와 함께할 가맹안내 확인하기</P>
+                    </div>
+                    <div class="con-img" data-aos="fade-up" data-aos-anchor=".con-img" data-aos-delay="100">
+                        <img src="images/franchise.png" alt="franchise">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="line4">
+            <div class="line4-1"></div>
+            <div class="line4-2"></div>
+        </div>
+    </main>
+    <a href="#" class="gotop"><svg width="104" height="99" viewBox="0 0 104 99" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M71.612 96.4665H32.3645C32.2932 95.1006 32.1805 93.5776 32.1355 92.0545C31.6924 77.1568 31.2681 62.2628 30.8137 47.3651C30.7912 46.568 30.9827 46.089 31.7224 45.6961C38.2148 42.2607 44.681 38.7767 51.1809 35.3601C51.6127 35.1318 52.3787 35.1356 52.8143 35.3638C59.318 38.7805 65.7954 42.2345 72.2503 45.741C72.6971 45.9842 73.159 46.7214 73.144 47.2154C72.7009 63.3742 72.1977 79.5293 71.7021 95.6844C71.6946 95.9539 71.642 96.2233 71.6157 96.4628L71.612 96.4665Z" />
+                                    <path
+                                        d="M25.6468 97.0129C19.3571 97.6827 13.2628 98.3339 7.0482 98.9963C5.64383 76.9659 4.23945 54.9281 2.82381 32.7331C3.29694 32.9875 3.66494 33.1597 4.00664 33.3767C10.3714 37.4146 16.7211 41.4674 23.1009 45.4827C23.8106 45.9281 24.1072 46.3958 24.1335 47.2565C24.6142 63.5127 25.1361 79.7651 25.643 96.0212C25.6543 96.3393 25.643 96.6574 25.643 97.0091L25.6468 97.0129Z" />
+                                    <path
+                                        d="M96.9508 98.9963C90.6949 98.3301 84.6005 97.679 78.5737 97.0353C78.5737 94.0266 78.4986 91.0067 78.5888 87.9904C78.9004 77.2017 79.2684 66.4129 79.6139 55.6204C79.7078 52.7239 79.7791 49.8274 79.918 46.9347C79.9368 46.5418 80.1771 46.0029 80.4888 45.8008C87.2704 41.4674 94.0782 37.1676 100.882 32.8678C100.916 32.8491 100.972 32.8678 101.164 32.8678C99.7595 54.8944 98.3589 76.9098 96.9508 99V98.9963Z" />
+                                    <path class="star"
+                                        d="M51.9957 0C53.3813 2.79543 54.6693 5.31393 55.8784 7.86985C56.2727 8.70436 56.7308 9.1422 57.7221 9.26195C60.5459 9.59501 63.3547 10.0778 66.0996 10.4894C64.1733 12.5139 62.3296 14.5497 60.3694 16.4657C59.5508 17.2665 59.2429 17.9626 59.4907 19.1376C60.0653 21.8208 60.437 24.5451 60.9402 27.5426C59.3406 26.7156 57.7822 26.1655 56.5318 25.2112C53.4489 22.8611 50.5613 22.8462 47.4747 25.2075C46.2355 26.1543 44.6922 26.7044 43.0626 27.5501C43.5807 24.4628 44.0126 21.585 44.5721 18.7335C44.7448 17.8653 44.497 17.3638 43.9225 16.7838C41.8947 14.7331 39.9196 12.6262 37.8844 10.4969C40.6894 10.074 43.5394 9.59875 46.4083 9.2395C47.2832 9.13098 47.7075 8.74554 48.0605 8.00832C49.2996 5.41498 50.5951 2.84782 51.9957 0.00374586V0Z" />
+                                    <path
+                                        d="M51.9957 0C53.3813 2.79543 54.6693 5.31393 55.8784 7.86985C56.2727 8.70436 56.7308 9.1422 57.7221 9.26195C60.5459 9.59501 63.3547 10.0778 66.0996 10.4894C64.1733 12.5139 62.3296 14.5497 60.3694 16.4657C59.5508 17.2665 59.2429 17.9626 59.4907 19.1376C60.0653 21.8208 60.437 24.5451 60.9402 27.5426C59.3406 26.7156 57.7822 26.1655 56.5318 25.2112C53.4489 22.8611 50.5613 22.8462 47.4747 25.2075C46.2355 26.1543 44.6922 26.7044 43.0626 27.5501C43.5807 24.4628 44.0126 21.585 44.5721 18.7335C44.7448 17.8653 44.497 17.3638 43.9225 16.7838C41.8947 14.7331 39.9196 12.6262 37.8844 10.4969C40.6894 10.074 43.5394 9.59875 46.4083 9.2395C47.2832 9.13098 47.7075 8.74554 48.0605 8.00832C49.2996 5.41498 50.5951 2.84782 51.9957 0.00374586V0Z" />
+                                    <path
+                                        d="M98.205 14.6208C101.363 14.5946 103.939 17.0906 103.999 20.2416C104.059 23.415 101.461 26.0906 98.2876 26.1206C95.1747 26.1505 92.5687 23.5871 92.5312 20.4586C92.4898 17.1879 94.9644 14.647 98.2087 14.6208H98.205Z" />
+                                    <path
+                                        d="M11.4716 20.3726C11.4603 23.5272 8.93322 26.0944 5.80529 26.1206C2.64732 26.1468 -0.0112294 23.4973 3.56693e-05 20.3314C0.0113007 17.1281 2.6323 14.5684 5.8466 14.6208C9.03836 14.6732 11.4829 17.173 11.4716 20.3688V20.3726Z" />
+                                </svg></a>
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-top">
+                <ul>
+                    <li><a href="#">개인정보처리방침</a></li>
+                    <li><a href="#">이용약관</a></li>
+                    <li><a href="#">고객문의</a></li>
+                    <li><a href="#">사이트맵</a></li>
+                </ul>
+                <ul>
+                    <li><a href="#">커피차 안내</a></li>
+                    <li><a href="#">창업설명회</a></li>
+                    <li><a href="#">기업특판</a></li>
+                </ul>
+            </div>
+            <div class="footer-mid">
+                <div class="mid-inner">
+                    <div class="logo"><img src="images/logo-white.png" alt="logo-white"></div>
+                    <div class="logo"><img src="images/logo-typo.png" alt="logo-typo"></div>
+                </div>
+                <div class="mid-inner">
+                    <div class="sns">
+                        <a href="#">
+                            <img src="images/instagram.png" alt="sns">
+                        </a>
+                        <a href="#">
+                            <img src="images/facebook.png" alt="facebook">
+                        </a>
+                        <a href="#">
+                            <img src="images/youtube.png" alt="youtube">
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-btm">
+                <div class="info">
+                    <ul>
+                        <li>법인명 : (주) 케이지에프앤비 </li>
+                        <li>대표자 : 윤석찬</li>
+                        <li>사업자등록번호 : 211-87-61044</li>
+                        <li>통신판매업 : 제2019-서울종로-0193호</li>
+                    </ul>
+                    <ul>
+                        <li>주소: 서울특별시 중구 통일로 92, 2층 (순화동, 케이지타워)</li>
+                        <li> 대표전화 : 02-2188-7100</li>
+                        <li>가맹문의 : 02-6350-7299</li>
+                    </ul>
+                </div>
+                <div class="copyright">
+                    <ul>
+                        <li>COPYRIGHT© KG F&B.</li>
+                        <li>ALL RIGHTS RESERVED.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script>
+        var swiper1 = new Swiper(".main", {
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+            keyboard: true,
+            loop: true,
+            loopAdditionalSlides: 1,
+            speed: 800,
+            autoplay: {
+                disableOnInteraction: false,
+                delay: 5000,
+            },
+            slidesPerView: 1,
+            spaceBetween: 20,
+            simulateTouch: false,
+        });
+        AOS.init();
+        var swiper2 = new Swiper(".event", {
+            cssMode: true,
+            navigation: {
+                nextEl: ".btn-next",
+                prevEl: ".btn-prev",
+            },
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+            keyboard: true,
+            speed: 800,
+            loop: true,
+            autoplay: {
+                delay: 5000,
+                disableOnInteraction: false,
+            },
+            slidesPerView: 4,
+            spaceBetween: 20,
+            simulateTouch: false,
+
+        });
+        var swiper3 = new Swiper(".best-slide", {
+            loop: true,
+            loopAdditionalSlides: 1,
+            loopedSlides: 7,
+            speed: 300,
+            autoplay: true,
+            slidesPerView: 7,
+            spaceBetween: -10,
+            centeredSlides: true,
+            centeredSlidesBounds: true,
+            clickable: true,
+        });
+        skrollr.init();
+    </script>
+</body>
+
+</html>
